@@ -1,0 +1,20 @@
+{
+  "name": "crhelper",
+  "package": "crhelper",
+  "version": "1.0.0",
+  "title": "مكتبة crhelper — مكتبة crhelper للغة APL للغة APL",
+  "description": "مكتبة crhelper للغة APL. كلمات عربية للغة APL تلف حزمة crhelper.",
+  "entry": "crhelper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crhelper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crhelper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crhelper"
+}
