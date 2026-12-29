@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة crhelper للغة APL
 
 مكتبة crhelper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `crhelper`.
